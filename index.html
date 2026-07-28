@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Now Showing — Picks For You</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="stage">
+
+  <header class="marquee-header">
+    <div class="marquee-eyebrow">Box office &middot; open till late</div>
+    <h1 class="marquee-title">NOW SHOWING<br><span class="accent">FOR YOU</span></h1>
+    <p class="marquee-sub">Pick a mood, pick a genre, or just say surprise me. Every stub below is punched to match.</p>
+    <div class="bulb-strip" aria-hidden="true">
+      <div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div>
+      <div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div>
+      <div class="bulb"></div><div class="bulb"></div><div class="bulb"></div>
+    </div>
+  </header>
+
+  <div class="controls">
+    <div class="control-row api-row" id="apiRow">
+      <span class="control-label">Data source</span>
+      <span class="api-status" id="apiStatus">Loading live titles…</span>
+    </div>
+    <div class="control-row" id="moodRow">
+      <span class="control-label">Mood</span>
+    </div>
+    <div class="control-row" id="genreRow">
+      <span class="control-label">Genre</span>
+    </div>
+    <div class="search-row">
+      <input class="search-input" id="searchInput" type="text" placeholder="Search by title, director, actor, or genre…" />
+      <button class="surprise-btn" id="surpriseBtn">🎞 SURPRISE ME</button>
+    </div>
+    <p class="result-count" id="resultCount"></p>
+  </div>
+
+  <div class="grid" id="grid"></div>
+
+</div>
+
+<div class="overlay" id="overlay">
+  <div class="modal" id="modal"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
